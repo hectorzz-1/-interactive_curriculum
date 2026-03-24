@@ -1,0 +1,37 @@
+@use "../abstracts/variables" as *;
+
+.skill-group {
+  background: var(--bg);
+  padding: $space-2xl $space-3xl;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+
+  &:hover {
+    background: var(--surface2);
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: $line-size-wide;
+    height: 0;
+    background: var(--accent);
+    transition: height 0.4s ease;
+  }
+
+  &:hover::before {
+    height: 100%;
+  }
+
+  .skill-group-title {
+    font-family: $font-secundary;
+    font-size: $font-size-s;
+    letter-spacing: $letter-spacing-extra-wide;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: $space-xl;
+  }
+}

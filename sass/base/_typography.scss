@@ -1,0 +1,29 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// general typography
+body {
+  font-family: $font-page;
+  font-weight: $font-weight-sm;
+}
+
+h1 {
+  font-family: $font-tertiary;
+  font-size: $h1-size;
+  font-weight: $font-weight-l;
+  line-height: 1;
+  color: var(--white);
+  margin-bottom: $space-md;
+
+  span {
+    color: var(--accent);
+    font-style: italic;
+  }
+}
+
+h2 {
+  font-family: $font-tertiary;
+  font-size: $h2-size;
+  font-weight: $font-weight-l;
+  color: var(--white);
+}

@@ -1,0 +1,21 @@
+@use "../abstracts/variables" as *;
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: $space-xl;
+  margin-bottom: $space-6xl;
+}
+
+.section-num {
+  font-family: $font-secundary;
+  font-size: $font-size-sm;
+  color: var(--accent);
+  letter-spacing: $letter-spacing-wide;
+}
+
+.section-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--border), transparent);
+}

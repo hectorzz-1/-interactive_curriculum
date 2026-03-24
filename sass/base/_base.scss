@@ -1,0 +1,10 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+section {
+  padding: $space-8xl $space-7xl;
+
+  @include breakpoint(tablethorizontal) {
+    padding: $space-6xl $space-3xl;
+  }
+}

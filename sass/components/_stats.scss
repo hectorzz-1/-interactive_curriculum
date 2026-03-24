@@ -1,0 +1,26 @@
+@use "../abstracts/variables" as *;
+
+.stat {
+  text-align: center;
+
+  .stat-n {
+    font-family: $font-tertiary;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-l;
+    color: var(--white);
+    line-height: 1;
+
+    span {
+      color: var(--accent);
+    }
+  }
+
+  .stat-label {
+    font-family: $font-secundary;
+    font-size: $font-size-sm;
+    color: var(--muted);
+    letter-spacing: $letter-spacing-middle;
+    text-transform: uppercase;
+    margin-top: $space-xs;
+  }
+}

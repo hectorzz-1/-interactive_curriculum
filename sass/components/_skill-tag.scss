@@ -1,0 +1,22 @@
+@use "../abstracts/variables" as *;
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+
+  .skill-tag {
+    font-family: $font-secundary;
+    font-size: $font-size-sm;
+    color: var(--text);
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    padding: $space-xs $space-md;
+    border-radius: 2px;
+    transition: all 0.2s;
+  }
+}
+
+.skill-group:hover .skill-tag {
+  border-color: var(--border2);
+}

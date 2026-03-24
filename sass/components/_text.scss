@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as *;
+
+.role {
+  font-family: $font-secundary;
+  font-size: $font-size-sm;
+  color: var(--muted);
+  letter-spacing: $letter-spacing-middle;
+  margin-bottom: $space-5xl;
+}
+
+.description {
+  font-size: $font-size-md;
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: $container-description;
+  margin-bottom: $space-5xl;
+}

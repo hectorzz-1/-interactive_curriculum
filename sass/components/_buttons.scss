@@ -1,0 +1,39 @@
+@use "../abstracts/variables" as *;
+
+.btn {
+  font-family: $font-secundary;
+  font-size: $font-size-sm;
+  letter-spacing: $letter-spacing-medium;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: $space-lg $space-3xl;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: $space-sm;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: $font-weight-md;
+
+  &:hover {
+    background: var(--accent3);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px $color-primary-shadow;
+  }
+}
+
+.btn-ghost {
+  border: 1px solid var(--border);
+  color: var(--muted);
+
+  &:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+  }
+}

@@ -1,0 +1,105 @@
+$bp-tablet: 768px;
+$bp-tablet-horizontal: 1024px;
+$bp-desktop: 1200px;
+$bp-desktop-xl: 1440px;
+
+// Page theme
+$color-bg: #0d0d0d;
+$color-surface: #141414;
+$color-surface2: #1c1c1c;
+$color-border: #2a2a2a;
+$color-border2: rgba(200, 240, 74, 0.2);
+$color-accent: #c8f04a;
+$color-accent2: #4af0c8;
+$color-accent3: #d9ff55;
+$color-text: #e8e8e0;
+$color-muted: #888880;
+$color-white: #f5f5f0;
+
+// Color shadows
+$color-primary-shadow: rgba(200, 240, 74, 0.25);
+
+// Color gradients
+$hero-accent: rgba(200, 240, 74, 0.08);
+
+// General typography
+$font-page: "DM Sans", sans-serif;
+$font-secundary: "DM Mono", monospace;
+$font-tertiary: "Playfair Display", serif;
+
+// typography size
+$font-weight-sm: 300;
+$font-weight-md: 500;
+$font-weight-l: 700;
+$font-weight-xl: 900;
+
+$font-size-s: 0.625rem; // 10px
+$font-size-sm: 0.75rem; // 12px
+$font-size-md: 0.9375rem; // 15px
+$font-size-l: 1.125rem; // 18px
+$font-size-xl: 2rem; // 32px
+$font-size-2xl: 3.25rem; // 52px
+
+// Letter spacing
+$letter-spacing-medium: 0.1em;
+$letter-spacing-middle: 0.12em;
+$letter-spacing-wide: 0.2em;
+$letter-spacing-extra-wide: 0.25em;
+
+// hN size
+$h1-size: clamp(3rem, 6vw, 5.5rem);
+$h2-size: clamp(2rem, 4vw, 3rem);
+
+// Big-link size
+$big-link-size: clamp(1.3rem, 3.4vw, 4rem);
+
+// Spaces
+$space-xxs: 0.125rem; // 2px
+$space-xs: 0.25rem; // 4px
+$space-sm: 0.5rem; // 8px
+$space-md: 0.75rem; // 12px
+$space-lg: 1rem; // 16px
+$space-xl: 1.25rem; // 20px
+$space-2xl: 1.75rem; // 28px
+$space-3xl: 2rem; // 32px
+$space-4xl: 2.5rem; // 40px
+$space-5xl: 3rem; // 48px
+$space-6xl: 4rem; // 64px
+$space-7xl: 5rem; // 80px
+$space-8xl: 6.25rem; // 100px
+
+// Position
+$offset-xs: 0.625rem; // 10px
+$offset-md: 2.5rem; // 40px
+$offset-lg: 3.75rem; // 60px
+$offset-2xl: 6rem; // 96px
+
+// z-index
+$z-navigation: 100;
+
+// Dot size
+$dot-size: 0.375rem; // 6px
+
+// line size
+$line-size-wide: 3px;
+
+// Scales
+$scale-hover: 1.2;
+$scale-active: 1.5;
+
+// Hero background
+$hero-circle-size: 37.5rem; // 600px
+$hero-circle-offset: -12.5rem; // -200px
+
+// Tag line size
+$tag-line-width: 2rem; // 32px
+$tag-line-height: 1px;
+
+// Conteiners
+$container-description: 30rem; // 480px
+$container-photo-ring: 20rem; // 320px
+$container-photo-ring-th: 13.75rem; // 220px
+$container-photo: 16.25rem; // 260px
+$container-photo-th: 11.25rem; // 180px
+$container-projects-cta: 37.5rem; // 600px
+$container-contact-icon: 2.5rem; // 40px

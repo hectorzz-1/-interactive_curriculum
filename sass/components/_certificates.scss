@@ -1,0 +1,104 @@
+@use "../abstracts/variables" as *;
+@use "../base/animations" as *;
+
+.cert-tab-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-md;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: $font-secundary;
+  font-size: $font-size-sm;
+  padding: $space-lg $space-2xl;
+  cursor: pointer;
+  transition: all 0.3s;
+  letter-spacing: $letter-spacing-medium;
+  margin-bottom: 0;
+
+  &:hover {
+    border-color: var(--accent2);
+    color: var(--accent2);
+  }
+}
+
+.cert-panel {
+  display: none;
+  margin-top: $space-4xl;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  animation: slideDown 0.35s ease;
+
+  &.open {
+    display: block;
+  }
+
+  .cert-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $space-xl $space-2xl;
+    border-bottom: 1px solid var(--border);
+
+    .cert-panel-title {
+      font-family: $font-secundary;
+      font-size: $font-size-sm;
+      color: var(--accent2);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .cert-close {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: $font-size-md;
+      cursor: pointer;
+      transition: color 0.2s;
+      font-family: $font-secundary;
+
+      &:hover {
+        color: var(--white);
+      }
+    }
+  }
+
+  .cert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+
+    .cert-item {
+      padding: $space-2xl;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.2s;
+
+      &:hover {
+        background: var(--surface);
+      }
+
+      .cert-issuer {
+        font-family: $font-secundary;
+        font-size: $font-size-s;
+        color: var(--accent2);
+        letter-spacing: $letter-spacing-wide;
+        text-transform: uppercase;
+        margin-bottom: $space-md;
+      }
+
+      .cert-name {
+        font-size: $font-size-md;
+        color: var(--white);
+        margin-bottom: $space-sm;
+        font-weight: $font-weight-sm;
+      }
+
+      .cert-date {
+        font-family: $font-secundary;
+        font-size: $font-size-sm;
+        color: var(--muted);
+      }
+    }
+  }
+}

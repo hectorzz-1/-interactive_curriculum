@@ -1,0 +1,50 @@
+@use "../abstracts/variables" as *;
+
+.contact-item {
+  background: var(--surface);
+  padding: $space-2xl $space-4xl;
+  display: flex;
+  align-items: flex-start;
+  gap: $space-xl;
+  transition: background 0.2s;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--surface2);
+  }
+
+  .contact-icon {
+    width: $container-contact-icon;
+    height: $container-contact-icon;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: $font-size-md;
+  }
+  .contact-label {
+    font-family: $font-secundary;
+    font-size: $font-size-s;
+    color: var(--muted);
+    letter-spacing: $letter-spacing-wide;
+    text-transform: uppercase;
+    margin-bottom: $space-xs;
+  }
+
+  .contact-value {
+    font-size: $font-size-md;
+    color: var(--white);
+    word-break: break-all;
+  }
+}
+
+.contact-value {
+  color: var(--text);
+  transition: color 0.2s;
+
+  a.contact-item:hover & {
+    color: var(--accent);
+  }
+}

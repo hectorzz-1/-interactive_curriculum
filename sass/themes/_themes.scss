@@ -1,0 +1,15 @@
+@use "../abstracts/variables" as *;
+
+:root {
+  --bg: #{$color-bg};
+  --surface: #{$color-surface};
+  --surface2: #{$color-surface2};
+  --border: #{$color-border};
+  --border2: #{$color-border2};
+  --accent: #{$color-accent};
+  --accent2: #{$color-accent2};
+  --accent3: #{$color-accent3};
+  --text: #{$color-text};
+  --muted: #{$color-muted};
+  --white: #{$color-white};
+}

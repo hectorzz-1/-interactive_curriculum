@@ -1,0 +1,153 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+  padding-top: $space-xl;
+
+  @include breakpoint(tablethorizontal) {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: $hero-circle-offset;
+    right: $hero-circle-offset;
+    width: $hero-circle-size;
+    height: $hero-circle-size;
+    border-radius: 50%;
+    background: radial-gradient(circle, $hero-accent 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: $space-7xl $space-6xl $space-7xl $space-7xl;
+    position: relative;
+
+    @include breakpoint(tablethorizontal) {
+      padding: $space-7xl $space-3xl $space-4xl;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 10%;
+      bottom: 10%;
+      width: 1px;
+      background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--border) 30%,
+        var(--border) 70%,
+        transparent
+      );
+
+      @include breakpoint(tablethorizontal) {
+        display: none;
+      }
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: $space-lg;
+      flex-wrap: wrap;
+    }
+  }
+
+  .hero-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $space-5xl $space-7xl $space-7xl $space-6xl;
+    position: relative;
+
+    @include breakpoint(tablethorizontal) {
+      padding: $space-6xl $space-3xl $space-xl;
+      gap: $space-7xl;
+      display: none;
+    }
+
+    .hero-stats {
+      position: absolute;
+      bottom: $offset-2xl;
+      right: $offset-md;
+      display: flex;
+      gap: $space-2xl;
+
+      @include breakpoint(tablethorizontal) {
+        position: static;
+        margin-top: $space-3xl;
+        justify-content: center;
+      }
+    }
+  }
+}
+
+#skills {
+  background: var(--surface);
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+
+    @include breakpoint(tablethorizontal) {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+  }
+}
+
+#proyectos {
+  background: var(--bg);
+  text-align: center;
+  padding: $space-7xl;
+
+  .projects-cta {
+    max-width: $container-projects-cta;
+    margin: 0 auto;
+
+    p {
+      color: var(--muted);
+      font-size: $font-size-md;
+      line-height: 1.8;
+      margin-bottom: $space-2xl;
+    }
+  }
+}
+
+#certificados {
+  background: var(--surface);
+
+  @include breakpoint(tablethorizontal) {
+    padding: $space-6xl $space-3xl;
+  }
+}
+
+#contacto {
+  background: var(--bg);
+
+  @include breakpoint(tablethorizontal) {
+    padding: $space-6xl $space-3xl;
+  }
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-xxs;
+
+  @include breakpoint(tablethorizontal) {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,35 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+footer {
+  padding: $space-4xl $space-7xl;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @include breakpoint(tablethorizontal) {
+    flex-direction: column;
+    gap: $space-md;
+    text-align: center;
+    padding: $space-4xl $space-3xl;
+  }
+
+  .footer-name {
+    font-family: $font-tertiary;
+    font-size: $font-size-l;
+    font-weight: $font-weight-l;
+    color: var(--white);
+
+    span {
+      color: var(--accent);
+    }
+  }
+
+  .footer-copy {
+    font-family: $font-secundary;
+    font-size: $font-size-sm;
+    color: var(--muted);
+    letter-spacing: $letter-spacing-middle;
+  }
+}

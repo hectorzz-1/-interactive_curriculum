@@ -1,0 +1,26 @@
+/* ---- HERO ---- */
+
+/* ---- PHOTO SIDE ---- */
+
+/* ---- SECTION COMMONS ---- */
+
+/* ---- SKILLS ---- */
+
+/* ---- PROJECTS LINK ---- */
+
+/* ---- CERTIFICATES (tab) ---- */
+
+/* ---- CONTACT ---- */
+
+/* ---- FOOTER ---- */
+
+/* ---- RESPONSIVE ---- */
+
+@media (max-width: 600px) {
+  .hero-btns {
+    flex-direction: column;
+  }
+  .btn {
+    justify-content: center;
+  }
+}
