@@ -74,7 +74,6 @@
     @include breakpoint(tablethorizontal) {
       padding: $space-6xl $space-3xl $space-xl;
       gap: $space-7xl;
-      display: none;
     }
 
     .hero-stats {

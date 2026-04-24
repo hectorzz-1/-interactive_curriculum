@@ -5,6 +5,10 @@
   position: relative;
   display: inline-block;
 
+  @include breakpoint(tablethorizontal) {
+    display: none;
+  }
+
   .photo-ring {
     width: $container-photo-ring;
     height: $container-photo-ring;
